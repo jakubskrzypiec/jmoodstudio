@@ -20,12 +20,18 @@
 
         <nav class="main-nav" aria-label="Główna nawigacja">
           <a class="active" href="#start">START</a>
-          <a href="#studio">STUDIO</a>
-          <a href="#projekty">PROJEKTY</a>
-          <a href="#kontakt">KONTAKT</a>
+          <a href="https://jmoodstudio.pl/studio/">STUDIO</a>
+          <a href="https://jmoodstudio.pl/kompleksowe/">PROJEKTY</a>
+          <a href="https://jmoodstudio.pl/kontakt/">KONTAKT</a>
         </nav>
 
-        <a class="social-link" href="#kontakt" aria-label="Przejdź do Instagrama">IG</a>
+        <a
+          class="social-link"
+          href="https://www.instagram.com/j.mood.studio/"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Instagram J Mood Studio"
+        >IG</a>
       </header>
 
       <section class="hero" id="start">
@@ -35,7 +41,11 @@
           <h1>
             <span>WNĘTRZA</span>
             <span>W DOBRYM</span>
-            <span>NASTROJU<span class="accent-dot">.</span></span>
+            <span class="sr-only">NASTROJU.</span>
+            <span class="word-rotator is-visible" aria-hidden="true">
+              <span data-rotating-word>NASTROJU</span>
+              <span class="accent-dot">.</span>
+            </span>
           </h1>
 
           <p class="hero-description">
@@ -43,15 +53,10 @@
             i naprawdę pasują do ludzi, którzy w nich żyją.
           </p>
 
-          <a class="project-link" href="#projekty">
+          <a class="project-link" href="https://jmoodstudio.pl/kompleksowe/">
             <span>POZNAJ PROJEKTY</span>
             <span class="arrow" aria-hidden="true">↗</span>
           </a>
-
-          <div class="signature">
-            <span>JUDYTA GANDOR</span>
-            <span>ARCHITEKTKA WNĘTRZ</span>
-          </div>
         </div>
 
         <div class="visual-stage" aria-label="Projekt wnętrza J Mood Studio">
@@ -85,6 +90,18 @@
           <span>SCROLL</span>
           <span class="scroll-line"></span>
         </div>
+
+        <footer class="contact-strip" id="kontakt">
+          <span class="footer-name">J MOOD STUDIO PROJEKTOWANIA WNĘTRZ</span>
+          <span class="footer-divider footer-divider-blue" aria-hidden="true"></span>
+          <a href="https://www.facebook.com/jmoodstudio/" target="_blank" rel="noreferrer">FACEBOOK</a>
+          <span class="footer-divider footer-divider-coral" aria-hidden="true"></span>
+          <a href="https://www.instagram.com/j.mood.studio/" target="_blank" rel="noreferrer">INSTAGRAM</a>
+          <span class="footer-divider footer-divider-peach" aria-hidden="true"></span>
+          <a href="tel:+48600555900">+48 600 555 900</a>
+          <span class="footer-divider footer-divider-blue" aria-hidden="true"></span>
+          <a href="mailto:judytagandor@gmail.com">JUDYTAGANDOR@GMAIL.COM</a>
+        </footer>
       </section>
     </main>
     <script src="script.js"></script>
